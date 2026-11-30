@@ -639,7 +639,9 @@ PT:
     LRA: Leiria
     LRS: Loures
     LSA: Lousã
-    LSB: Lisboa
+    LSB:
+      default: Lisboa
+      alt_en: Lisbon
     LSD: Lousada
     MAC: Mação
     MAD: Madalena
