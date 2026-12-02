@@ -1273,6 +1273,11 @@ KN:
         {{{house_number}}} {{{road}}}
         {{#first}} {{{city}}} || {{{town}}} || {{{village}}} || {{{hamlet}}} {{/first}}, {{#first}} {{{state}}} || {{{island}}} {{/first}}
         {{{country}}}
+    fallback_template: |
+        {{#first}} {{{city}}} || {{{town}}} || {{{village}}} || {{{hamlet}}} {{/first}}
+        {{{region}}}
+        {{{island}}}
+        {{{country}}}
 
 # Democratic People's Republic of Korea / North Korea
 KP:
