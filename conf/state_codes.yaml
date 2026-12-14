@@ -1,9 +1,11 @@
 AE:
     AJ:
       default: عجمان
+      alt_ar: إمارة عجمان
       alt_en: Ajman Emirate
     AZ:
       default: أبو ظبي
+      alt_ar: أبوظبي
       alt_en: Abu Dhabi Emirate
     DU:
       default: دبي
@@ -1422,22 +1424,28 @@ KN:
     N: Nevis
 KW:
     AH:
-      default: الاحمدي
+      default: الأحمدي
+      alt_ar: محافظة الأحمدي
       alt_en: Ahmadi
     FA:
       default: الفروانية
+      alt_ar: محافظة الفروانية
       alt_en: Farwaniya
     HA:
       default: حولي
+      alt_ar: محافظة حولي
       alt_en: Hawalli
     JA:
       default: الجهراء
+      alt_ar: محافظة الجهراء
       alt_en: Jahra
     KU:
       default: العاصمة
+      alt_ar: محافظة العاصمة
       alt_en: Al Asimah
     MU:
       default: مبارك الكبير
+      alt_ar: محافظة مبارك الكبير
       alt_en: Mubarak Al-Kabeer
 LA:
     AT:
@@ -1983,18 +1991,22 @@ OM:
       alt_en: Al Buraymi Governorate
     DA:
       default: محافظة الداخلية
+      alt_ar: الداخلية
       alt_en: Ad Dakhiliyah Governorate
     MA:
       default: مسقط
+      alt_ar: محافظة مسقط
       alt_en: Muscat
     MU:
       default: محافظة مسندم
       alt_en: Musandam Governorate
     SJ:
       default: جنوب الشرقية
+      alt_ar: محافظة جنوب الشرقية
       alt_en: Ash Sharqiyah South
     SS:
       default: شمال الشرقية
+      alt_ar: محافظة شمال الشرقية
       alt_en: Ash Sharqiyah North
     WU:
       default: محافظة الوسطى
@@ -2004,6 +2016,7 @@ OM:
       alt_en: Ad Dhahirah Governorate
     ZU:
       default: محافظة ظفار
+      alt_ar: ظفار
       alt_en: Dhofar
 PE:
     AMA: Amazonas
