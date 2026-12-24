@@ -2077,7 +2077,7 @@ PH:
     ANT: Antique
     APA: Apayao
     AUR: Aurora
-    BAN: Batasn
+    BAN: Bataan
     BAS: Basilan
     BEN: Benguet
     BIL: Biliran
@@ -2094,11 +2094,14 @@ PH:
     CAT: Catanduanes
     CAV: Cavite
     CEB: Cebu
-    COM: Compostela Valley
+    COM:
+      default: Davao de Oro
+      alt_en: Compostela Valley
     DAO: Davao Oriental
     DAS: Davao del Sur
     DAV: Davao del Norte
     DIN: Dinagat Islands
+    DVO: Davao Occidental
     EAS: Eastern Samar
     GUI: Guimaras
     IFU: Ifugao
@@ -2106,7 +2109,7 @@ PH:
     ILN: Ilocos Norte
     ILS: Ilocos Sur
     ISA: Isabela
-    KAL: Kalinga-Apayso
+    KAL: Kalinga
     LAG: Laguna
     LAN: Lanao del Norte
     LAS: Lanao del Sur
@@ -2115,12 +2118,20 @@ PH:
     MAD: Marinduque
     MAG: Maguindanao
     MAS: Masbate
-    MDC: Mindoro Occidental
-    MDR: Mindoro Oriental
+    MDC:
+      default: Occidental Mindoro
+      alt_en: Mindoro Occidental
+    MDR:
+      default: Oriental Mindoro
+      alt_en: Mindoro Oriental
+    MGN: Maguindanao del Norte
+    MGS: Maguindanao del Sur
     MOU: Mountain Province
     MSC: Misamis Occidental
     MSR: Misamis Oriental
-    NCO: North Cotabato
+    NCO:
+      default: Cotabato
+      alt_en: North Cotabato
     NEC: Negros Occidental
     NER: Negros Oriental
     NSA: Northern Samar
@@ -2144,7 +2155,9 @@ PH:
     SUR: Surigao del Sur
     TAR: Tarlac
     TAW: Tawi-Tawi
-    WSA: Western Samar
+    WSA:
+      default: Samar
+      alt_en: Western Samar
     ZAN: Zamboanga del Norte
     ZAS: Zamboanga del Sur
     ZMB: Zambales
