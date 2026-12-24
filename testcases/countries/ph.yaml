@@ -80,3 +80,36 @@ expected:  |
     Gerona - Pura Road, Poblacion 1
     2312 Pura
     Philippines
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/phlEn.pdf
+description: province, not region, after the postcode
+components:
+    house_number: 96
+    road: Hermogenes St.
+    suburb: Del Pilar
+    city: San Fernando
+    postcode: 2000
+    state: Pampanga
+    region: Central Luzon
+    country: Philippines
+    country_code: PH
+    attention: Mr. Samuel H. Magtanggol
+expected:  |
+    Mr. Samuel H. Magtanggol
+    96 Hermogenes St., Del Pilar, San Fernando
+    2000 Pampanga
+    Philippines
+---
+description: Metro Manila has no province
+components:
+    road: Padre Burgos Avenue
+    suburb: Ermita
+    city: Manila
+    postcode: 1000
+    region: Metro Manila
+    country: Philippines
+    country_code: PH
+expected:  |
+    Padre Burgos Avenue, Ermita, Manila
+    1000 Metro Manila
+    Philippines
