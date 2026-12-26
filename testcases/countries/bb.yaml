@@ -13,8 +13,19 @@ components:
 expected:  |
     General Post Office
     Cheapside Road
-    Bridgetown
+    Bridgetown BB11093
     Barbados
-
-
-
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/brbEn.pdf
+description: postcode after the locality
+components:
+    road: 04th Ave., Cherry Lane
+    village: Farm Road
+    county: Saint Peter
+    postcode: BB26028
+    country: Barbados
+    country_code: bb
+expected:  |
+    04th Ave., Cherry Lane
+    Farm Road BB26028
+    Barbados

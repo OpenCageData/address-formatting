@@ -12,6 +12,19 @@ expected:  |
     Gibraltar Museum
     18-20 Bomb House Lane
     Gibraltar
-
-
-
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/gibEn.pdf
+description: postcode below the town
+components:
+    house_number: 57/63
+    road: Line Wall Road
+    city: Gibraltar
+    postcode: GX11 1AA
+    country: Gibraltar
+    country_code: gi
+    attention: Hassans
+expected:  |
+    Hassans
+    57/63 Line Wall Road
+    Gibraltar
+    GX11 1AA

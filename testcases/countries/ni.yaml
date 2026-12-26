@@ -20,9 +20,22 @@ expected:  |
     Antiguo Palacio de Gobierno
     Plaza de la República
     Centro Histórico Cultural
+    11001
     Managua
     Nicaragua
-
-
-
-
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/nicEn.pdf
+description: postcode above the city
+components:
+    house_number: C-IV-45
+    road: Residencial Bello Horizonte
+    city: Managua
+    postcode: 11147
+    state: Managua
+    country: Nicaragua
+    country_code: ni
+expected:  |
+    Residencial Bello Horizonte C-IV-45
+    11147
+    Managua
+    Nicaragua
