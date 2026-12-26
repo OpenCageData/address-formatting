@@ -16,5 +16,21 @@ expected:  |
     Krastyo Sarafov National Academy for Theatre and Film Arts
     Georgi Sava Rakovski St.
     Centre
-    Sofia 1000
+    1000 Sofia
+    Bulgaria
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/bgrEn.pdf
+description: postcode before the city
+components:
+    house_number: 2
+    road: ul. Aleksandŭr Ekzarkh
+    city: Plovdiv
+    postcode: 4000
+    country: Bulgaria
+    country_code: BG
+    attention: Detelina Ivanova Khristova
+expected:  |
+    Detelina Ivanova Khristova
+    ul. Aleksandŭr Ekzarkh 2
+    4000 Plovdiv
     Bulgaria
