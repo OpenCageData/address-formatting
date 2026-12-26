@@ -367,7 +367,12 @@ BA:
 
 # Barbados
 BB:
-    address_template: *generic16
+    address_template: |
+        {{{attention}}}
+        {{{house}}}
+        {{{house_number}}} {{{road}}}
+        {{#first}} {{{city}}} || {{{town}}} || {{{village}}} || {{{hamlet}}} || {{{municipality}}} || {{{county}}} || {{{state_district}}} || {{{state}}} {{/first}} {{{postcode}}}
+        {{{country}}}
 
 # Bangladesh
 BD:
@@ -912,7 +917,13 @@ GH:
 
 # Gibraltar
 GI:
-    address_template: *generic16
+    address_template: |
+        {{{attention}}}
+        {{{house}}}
+        {{{house_number}}} {{{road}}}
+        {{#first}} {{{city}}} || {{{town}}} || {{{village}}} || {{{hamlet}}} || {{{municipality}}} || {{{county}}} || {{{state_district}}} || {{{state}}} {{/first}}
+        {{{postcode}}}
+        {{{country}}}
 
 # Greenland
 GL:
@@ -1607,7 +1618,14 @@ NG:
 
 # Nicaragua
 NI:
-    address_template: *generic21
+    address_template: |
+        {{{attention}}}
+        {{{house}}}
+        {{{road}}} {{{house_number}}}
+        {{#first}} {{{suburb}}} || {{{city_district}}} || {{{neighbourhood}}} {{/first}}
+        {{{postcode}}}
+        {{#first}} {{{city}}} || {{{town}}} || {{{village}}} || {{{hamlet}}} || {{{state}}} {{/first}}
+        {{{country}}}
 
 # Netherlands
 NL:
@@ -2116,7 +2134,13 @@ VA:
 
 # Saint Vincent and the Grenadines
 VC:
-    address_template: *generic17
+    address_template: |
+        {{{attention}}}
+        {{{house}}}
+        {{{road}}} {{{house_number}}}
+        {{#first}} {{{city}}} || {{{town}}} || {{{village}}} || {{{hamlet}}} || {{{municipality}}} || {{{county}}} || {{{state_district}}} || {{{state}}} {{/first}}
+        {{{postcode}}}
+        {{{country}}}
 
 # Venezuela
 VE:

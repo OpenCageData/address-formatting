@@ -13,6 +13,17 @@ expected:  |
     Grenville Street
     Kingstown
     Saint Vincent and the Grenadines
-
-
-
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/vctEn.pdf
+description: postcode below the city
+components:
+    road: Halifax Street
+    city: Kingstown
+    postcode: VC0120
+    country: Saint Vincent and the Grenadines
+    country_code: vc
+expected:  |
+    Halifax Street
+    Kingstown
+    VC0120
+    Saint Vincent and the Grenadines
