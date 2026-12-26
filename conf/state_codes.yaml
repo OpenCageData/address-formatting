@@ -427,6 +427,19 @@ BF:
     ZIR: Ziro
     ZON: Zondoma
     ZOU: Zoundwéogo
+BH:
+    '13':
+      default: محافظة العاصمة
+      alt_en: Capital Governorate
+    '14':
+      default: المحافظة الجنوبية
+      alt_en: Southern Governorate
+    '15':
+      default: محافظة المحرق
+      alt_en: Muharraq Governorate
+    '17':
+      default: المحافظة الشمالية
+      alt_en: Northern Governorate
 BI:
     BB: Bubanza
     BL: Bujumbura Rural
@@ -2288,6 +2301,46 @@ RO:
     VL: Vâlcea
     VN: Vrancea
     VS: Vaslui
+SA:
+    '01':
+      default: منطقة الرياض
+      alt_en: Riyadh Region
+    '02':
+      default: منطقة مكة المكرمة
+      alt_en: Makkah Region
+    '03':
+      default: منطقة المدينة المنورة
+      alt_en: Medina Province
+    '04':
+      default: المنطقة الشرقية
+      alt_en: Eastern Province
+    '05':
+      default: منطقة القصيم
+      alt_en: Al-Qassim Province
+    '06':
+      default: منطقة حائل
+      alt_en: Ḥa'il Province
+    '07':
+      default: منطقة تبوك
+      alt_en: Tabuk Province
+    '08':
+      default: منطقة الحدود الشمالية
+      alt_en: Northern Borders Province
+    '09':
+      default: منطقة جازان
+      alt_en: Jazan Province
+    '10':
+      default: منطقة نجران
+      alt_en: Najran Region
+    '11':
+      default: منطقة الباحة
+      alt_en: Al-Bahah Province
+    '12':
+      default: منطقة الجوف
+      alt_en: Al Jawf Region
+    '14':
+      default: منطقة عسير
+      alt_en: "'Asir Province"
 SB:
     CE: Central Province
     CH: Choiseul Province
