@@ -13,7 +13,20 @@ components:
 expected:  |
     BLUES Cafe
     Amir Temur street 66
-    Samarkand
+    140100 Samarkand
     Samarkand Province
     Uzbekistan
-    140100
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/uzbEn.pdf
+description: postcode before the city
+components:
+    house_number: 4
+    road: ul. Murtso Ulyzbeka
+    city: Samarkand
+    postcode: 140101
+    country: Uzbekistan
+    country_code: uz
+expected:  |
+    ul. Murtso Ulyzbeka 4
+    140101 Samarkand
+    Uzbekistan

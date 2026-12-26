@@ -15,10 +15,23 @@ expected:  |
     Banco de Reservas
     Avenida Jiménez Moya
     Ensanche Evoristo Morales
-    Santo Domingo, DN
-    10102
+    10102 Santo Domingo, DN
     Dominican Republic
-
-
-
-
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/domEn.pdf
+description: postcode before the city
+components:
+    house_number: 33
+    road: C/45
+    suburb: Los Minas
+    city: Santo Domingo
+    postcode: 11903
+    country: Dominican Republic
+    country_code: do
+    attention: Dominica L. Hernandez
+expected:  |
+    Dominica L. Hernandez
+    C/45 33
+    Los Minas
+    11903 Santo Domingo
+    Dominican Republic

@@ -12,7 +12,7 @@ components:
 expected: |
     Jordan National Gallery of Fine Arts, Building 1
     Husni Fareez Street
-    11190 Amman
+    Amman 11190
     Jordan
 ---
 description: Supermarket, 31.95101,35.91891
@@ -27,7 +27,7 @@ components:
 expected: |
     هَبوب - Haboob
     Abu Al Wafa Al Dajani Street
-    11183 Amman
+    Amman 11183
     Jordan
 ---
 description: Supermarket, language=ar, 31.95101,35.91891
@@ -42,7 +42,7 @@ components:
 expected: |
     هَبوب
     Abu Al Wafa Al Dajani Street
-    11183 عمان
+    عمان 11183
     الأردن
 ---
 description: Dental clinic, 31.91740,35.89150
@@ -58,7 +58,7 @@ components:
 expected: |
     Khalifeh Mall
     جبل عرفات
-    11183 Amman
+    Amman 11183
     Jordan
 ---
 description: Dental clinic, language=ar, 31.91740,35.89150
@@ -74,5 +74,20 @@ components:
 expected: |
     خليفة مول
     جبل عرفات
-    11183 عمان
+    عمان 11183
     الأردن
+---
+# https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/jorEn.pdf
+description: postcode after the city
+components:
+    road: Al Mohazab Al Halabi
+    city: Amman
+    postcode: 11937
+    country: Jordan
+    country_code: jo
+    attention: Mr. Mohamed Moustafa Al-Auramla
+expected: |
+    Mr. Mohamed Moustafa Al-Auramla
+    Al Mohazab Al Halabi
+    Amman 11937
+    Jordan
