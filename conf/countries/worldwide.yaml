@@ -1746,7 +1746,7 @@ PL:
     address_template: |
         {{{attention}}}
         {{{house}}}
-        {{#first}} {{{road}}} || {{{place}}} || {{{hamlet}}} || {{{quarter}}} || {{{ village }}}{{/first}} {{{house_number}}}
+        {{#first}} {{{road}}} || {{{place}}} || {{{hamlet}}} || {{{quarter}}} || {{{village}}}{{/first}} {{{house_number}}}
         {{{postcode}}} {{#first}} {{{postal_city}}} || {{{town}}} || {{{city}}} || {{{municipality}}} || {{{village}}} || {{{hamlet}}} || {{{county}}} || {{{state}}} {{/first}}
         {{{archipelago}}}
         {{{country}}}
