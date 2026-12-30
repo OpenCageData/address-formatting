@@ -456,7 +456,7 @@ BR:
     address_template: |
         {{{attention}}}
         {{{house}}}
-        {{{road}}}, {{{house_number}}}{{#first}}, {{{quarter}}}{{/first}}
+        {{{road}}}, {{{house_number}}}, {{{quarter}}}
         {{#first}} {{{suburb}}} || {{{city_district}}} || {{{village}}} || {{{hamlet}}}{{/first}}
         {{#first}} {{{city}}} || {{{town}}} || {{{state_district}}} {{/first}} - {{#first}} {{{state_code}}} || {{{state}}} {{/first}}
         {{{postcode}}}
@@ -1746,7 +1746,7 @@ PL:
     address_template: |
         {{{attention}}}
         {{{house}}}
-        {{#first}} {{{road}}} || {{{place}}} || {{{hamlet}}} || {{{quarter}}} || {{{ village }}}{{/first}} {{{house_number}}}
+        {{#first}} {{{road}}} || {{{place}}} || {{{hamlet}}} || {{{quarter}}} || {{{village}}}{{/first}} {{{house_number}}}
         {{{postcode}}} {{#first}} {{{postal_city}}} || {{{town}}} || {{{city}}} || {{{municipality}}} || {{{village}}} || {{{hamlet}}} || {{{county}}} || {{{state}}} {{/first}}
         {{{archipelago}}}
         {{{country}}}
